@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Container & Sanitärcontainer | Straßenanmeldung Berlin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="topbar">Kein Amt, keine Behörde – privater Vermittlungsservice für Berlin.</div>
+    <div class="navbar">
+      <div class="logo">Straßenanmeldung Berlin</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a class="active" href="container.html">Container &amp; Sanitärcontainer</a></li>
+          <li><a href="halteverbot.html">Halteverbotszonen</a></li>
+          <li><a href="kfz-zulassung.html">KFZ-Zulassung</a></li>
+          <li><a href="preise.html">Preise</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Container &amp; Sanitärcontainer im öffentlichen Raum</h1>
+      <p>Sie möchten einen Abfall-, Bau- oder Sanitärcontainer im öffentlichen Straßenraum aufstellen? Wir kümmern uns um die Sondernutzungserlaubnis der öffentlichen Straßenflächen in Berlin – schnell, digital und transparent.</p>
+      <div class="notice">Sondernutzung öffentlicher Straßenflächen ist genehmigungspflichtig. Wir vermitteln den Antrag im Namen des Kunden.</div>
+    </section>
+
+    <section class="section">
+      <h2>Preisrechner für die Sondernutzungsgebühr</h2>
+      <p>Die Berechnung orientiert sich an den Sondernutzungsgebühren des Berliner Senats (Wertstufe, Fläche, Dauer) zuzüglich einer festen Servicegebühr von 40 €.</p>
+      <div class="grid three">
+        <form class="card pricing-box" data-calculator>
+          <div>
+            <label for="street">Adresse</label>
+            <input id="street" name="street" type="text" placeholder="Straße, Hausnummer" required />
+          </div>
+          <div>
+            <label for="plz">PLZ (Berlin)</label>
+            <input id="plz" name="plz" type="text" placeholder="z. B. 10115" required />
+          </div>
+          <div>
+            <label for="container-type">Containerart</label>
+            <select id="container-type" name="type">
+              <option>Abfallcontainer</option>
+              <option>Baucontainer</option>
+              <option>Sanitärcontainer / Dixi</option>
+            </select>
+          </div>
+          <div>
+            <label for="size">Containergröße</label>
+            <select id="size" name="size">
+              <option value="small">Klein (3 m²)</option>
+              <option value="medium">Mittel (6 m²)</option>
+              <option value="large">Groß (9 m²)</option>
+              <option value="xlarge">XL (12 m²)</option>
+            </select>
+          </div>
+          <div>
+            <label for="days">Standdauer (Tage)</label>
+            <input id="days" name="days" type="number" min="1" value="7" required />
+          </div>
+        </form>
+
+        <div class="card price-output">
+          <div>Wertstufe: <strong data-tier>-</strong></div>
+          <div>Fläche: <strong data-area>-</strong></div>
+          <div>Behördliche Gebühr: <strong data-price>Bitte alle Felder ausfüllen.</strong></div>
+          <div>Servicegebühr: <strong data-fee>40,00 €</strong></div>
+          <div>Gesamtpreis: <strong data-total>40,00 €</strong></div>
+        </div>
+
+        <div class="card">
+          <h3>Pflicht-Hinweise</h3>
+          <ul>
+            <li>Antrag erfolgt als Vermittlung in Ihrem Namen mit Vollmacht.</li>
+            <li>Gebühren fallen auch bei Ablehnung durch Behörden an.</li>
+            <li>Keine Amtstätigkeit – privater Service.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <strong>Straßenanmeldung Berlin</strong>
+      <p>Privater Vermittlungsservice für Sondernutzungen und KFZ-Zulassung in Berlin.</p>
+      <div class="footer-links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="agb.html">AGB</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner" data-cookie-banner>
+    <strong>Cookie-Einstellungen</strong>
+    <p>Wir verwenden nur technisch notwendige Cookies. Tracking oder Analyse erfolgt ausschließlich mit Ihrer Einwilligung.</p>
+    <div class="cookie-actions">
+      <button class="button primary" data-cookie-accept>Akzeptieren</button>
+      <button class="button secondary" data-cookie-decline>Ablehnen</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
